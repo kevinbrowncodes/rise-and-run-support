@@ -1,8 +1,8 @@
-# Construction Pro Trig Calc — Privacy Policy
+# Construction Pro Calc — Privacy Policy
 
 **Effective date: December 23, 2026**
 
-Construction Pro Trig Calc does not collect, store, transmit or share any personal data.
+Construction Pro Calc does not collect, store, transmit or share any personal data.
 
 - The app works entirely on your device and makes **no network connections of its own**.
   The one exception is buying or restoring Pro, which Apple's App Store handles (below).

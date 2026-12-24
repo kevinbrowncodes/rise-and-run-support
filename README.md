@@ -1,8 +1,8 @@
-# Construction Pro Trig Calc — Support
+# Construction Pro Calc — Support
 
 **Pay once. Works offline. Shows its work.**
 
-Construction Pro Trig Calc (first submitted as Construction Calc: Rise & Run) is a
+Construction Pro Calc (first submitted as Construction Calc: Rise & Run) is a
 feet-inch-fraction construction calculator for iPhone, iPad and iPhone Duo. Free, with no
 time limit: add feet, inches and sixteenths the way you read a tape, solve any right triangle
 from pitch, rise, run or diagonal, convert to metric in one tap, read a pitch by holding the
